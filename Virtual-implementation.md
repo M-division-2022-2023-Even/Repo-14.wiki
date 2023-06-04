@@ -1,4 +1,15 @@
 # CIRCUITE DIAGRAM
+![Screenshot 2023-06-04 122118](https://github.com/M-division-2022-2023-Even/Repo-14/assets/130968077/b57462d4-e712-4b1b-90bb-db7bbb4768a7)
+
+
+ 
+![image](https://github.com/M-division-2022-2023-Even/Repo-14/assets/130968077/d93aa335-23a5-46ba-8b73-91f19f9f6586)
+
+
+
+![image](https://github.com/M-division-2022-2023-Even/Repo-14/assets/130968077/fe805254-aebc-45de-846f-b23b84dbc7a2)
+
+
 # BILL OF MATARIALS(BOM)
 |Sl.No|Part name/drawing|Name of the consumable|Specification|Qty|Fabrication process if needed|
 |-----|-----------------|----------------------|-------------|---|-----------------------------|
