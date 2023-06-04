@@ -8,6 +8,13 @@
 
 
 ![image](https://github.com/M-division-2022-2023-Even/Repo-14/assets/130968077/fe805254-aebc-45de-846f-b23b84dbc7a2)
+# FLOW CHART
+                                                          SORTING UNIT
+![WhatsApp Image 2023-06-04 at 11 54 48](https://github.com/M-division-2022-2023-Even/Repo-14/assets/130968077/95df0a87-30e5-40d8-bda3-d3922ef70f48)
+
+                                                          INDICATION UNIT
+![WhatsApp Image 2023-06-04 at 11 06 12](https://github.com/M-division-2022-2023-Even/Repo-14/assets/130968077/94bc19a5-b143-4d88-9bee-eac47beb580d)
+
 
 
 # BILL OF MATARIALS(BOM)
