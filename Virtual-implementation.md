@@ -1,4 +1,5 @@
-# Bill of material
+# CIRCUITE DIAGRAM
+# BILL OF MATARIALS(BOM)
 |Sl.No|Part name/drawing|Name of the consumable|Specification|Qty|Fabrication process if needed|
 |-----|-----------------|----------------------|-------------|---|-----------------------------|
 |1|Reservoir(pipe)|Acrylic sheet|d=8cm,l=30cm|1|laser cutting and bending|
