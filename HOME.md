@@ -1,2 +1,7 @@
-Welcome to the Repo-14 wiki!
+WELCOME TO TEAM 14
+
+TEAM GUIDE:- VINAY TALAGERI
+
+TEAM SIZE:- 05
+
  
